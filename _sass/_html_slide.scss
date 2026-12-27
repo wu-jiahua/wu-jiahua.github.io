@@ -815,10 +815,8 @@ hr {
   }
 }
 
-.research-content,
-.students-content {
-  .research-section:first-of-type h2,
-  .students-section:first-of-type h2 {
+.research-content {
+  .research-section:first-of-type h2 {
     margin-top: 0;
   }
 
@@ -832,77 +830,6 @@ hr {
     margin-bottom: 1.5rem;
     padding-bottom: 0.58rem;
     border-bottom: 1px solid var(--rule);
-  }
-}
-
-/* ---------- Students Page ---------- */
-.student-list {
-  list-style: none;
-  padding-left: 0;
-  margin: 0 0 2.1rem 0;
-}
-
-.student-item {
-  margin: 0 0 1.45rem 0;
-  padding: 0;
-
-  &:last-child {
-    margin-bottom: 0;
-  }
-
-  .student-name {
-    display: block;
-    width: fit-content;
-    max-width: 100%;
-    font-size: clamp(1.22rem, 1.08rem + 0.24vw, 1.44rem);
-    line-height: 1.36;
-    font-weight: 400;
-    color: var(--blue);
-    margin-bottom: 0.2rem;
-    text-decoration: none;
-
-    &:hover {
-      color: var(--blue);
-      text-decoration: underline;
-      text-underline-offset: 3px;
-      text-decoration-thickness: 1px;
-    }
-  }
-
-  .student-role {
-    font-size: clamp(1.08rem, 0.99rem + 0.15vw, 1.22rem);
-    line-height: 1.52;
-    color: var(--ink2);
-
-    .student-degree {
-      color: var(--ink);
-    }
-
-    a.coauthor-link {
-      color: var(--ink);
-      text-decoration: none;
-
-      &:hover {
-        color: var(--blue);
-        text-decoration: underline;
-        text-underline-offset: 3px;
-        text-decoration-thickness: 1px;
-      }
-    }
-  }
-
-  .student-placement {
-    margin-top: 0.14rem;
-    font-size: clamp(1.05rem, 0.97rem + 0.13vw, 1.17rem);
-    line-height: 1.48;
-
-    .placement-label {
-      color: var(--ink2);
-    }
-
-    .placement-value {
-      color: var(--ink);
-    }
   }
 }
 
