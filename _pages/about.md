@@ -17,6 +17,8 @@ I am an Associate Professor of Operations at Imperial Business School, [Imperial
 
 Before joining Imperial, I received a Ph.D. in Operations Management from the Rotman School of Management and a master's degree in Electrical and Computer Engineering from the [University of Toronto](https://www.utoronto.ca/), as well as a bachelor's degree in Electronic Engineering from [Tsinghua University](https://www.tsinghua.edu.cn/en/).
 
+I serve as an Associate Editor for Operations Research, Decision Sciences, and Naval Research Logistics.
+
 <section class="selected-research" aria-labelledby="selected-research-heading">
   <div class="section-bar">
     <h2 id="selected-research-heading">Selected Research</h2>
