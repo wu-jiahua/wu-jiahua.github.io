@@ -1,0 +1,56 @@
+# Structured student supervision and doctoral collaboration data for /students/.
+
+supervision:
+  - name: "Yanwei Sun"
+    url: "https://yanwei-sun.github.io/"
+    degree: "Ph.D. Candidate in Analytics & Operations"
+    institution: "Imperial Business School"
+    years: "2022–"
+    coadvisor:
+      name: "Chiwei Yan"
+      url: "https://yanchiwei.github.io/"
+
+  - name: "Niloofar Zamani-Foroushani"
+    url: "https://profiles.imperial.ac.uk/n.zamani-foroushani20"
+    degree: "Ph.D. in Analytics & Operations"
+    institution: "Imperial Business School"
+    years: "2021–2026"
+    coadvisor:
+      name: "Zhe Liu"
+      url: "https://blogs.imperial.ac.uk/zhe-liu/about/"
+    placement_label: "Initial placement"
+    placement: "QuantumBlack, AI by McKinsey"
+
+collaborators:
+  - name: "Fupeng Sun"
+    url: "https://fupeng-sun.github.io/homepage/"
+    degree: "Ph.D. Candidate in Analytics & Operations"
+    institution: "Imperial Business School"
+
+  - name: "Wanjiang Deng"
+    url: "https://person.zju.edu.cn/en/dwj"
+    degree: "Ph.D."
+    institution: "National University of Singapore"
+    placement_label: "Current affiliation"
+    placement: "School of Management, Zhejiang University"
+
+  - name: "Peng Luo"
+    url: "https://bs.scu.edu.cn/gongye/201909/5758.html"
+    degree: "Ph.D."
+    institution: "The Hong Kong Polytechnic University"
+    placement_label: "Current affiliation"
+    placement: "Business School, Sichuan University"
+
+  - name: "Longyuan Du"
+    url: "http://www.longyuandu.com/"
+    degree: "Ph.D."
+    institution: "Rotman School of Management, University of Toronto"
+    placement_label: "Current affiliation"
+    placement: "School of Management, University of San Francisco"
+
+  - name: "Hongqiao Chen"
+    url: "https://chq2024.github.io/"
+    degree: "Ph.D."
+    institution: "Chinese Academy of Sciences (Visiting Ph.D. Student, University of Toronto)"
+    placement_label: "Current affiliation"
+    placement: "School of Management and Engineering, Nanjing University"

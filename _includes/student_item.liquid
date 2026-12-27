@@ -1,0 +1,20 @@
+{% assign student = include.student %}
+<li class="student-item">
+  <a class="student-name" href="{{ student.url }}" target="_blank" rel="noopener">{{ student.name }}</a>
+
+  <div class="student-role">
+    <span class="student-degree">{{ student.degree }}</span>
+    {%- if student.institution %}, {{ student.institution }}{% endif -%}
+    {%- if student.years %}, {{ student.years }}{% endif -%}
+    {%- if student.coadvisor %}
+      (co-advised with <a class="coauthor-link" href="{{ student.coadvisor.url }}" target="_blank" rel="noopener">{{ student.coadvisor.name }}</a>)
+    {%- endif %}
+  </div>
+
+  {% if student.placement %}
+    <div class="student-placement">
+      <span class="placement-label">{{ student.placement_label | default: 'Placement' }}:</span>
+      <span class="placement-value">{{ student.placement }}</span>
+    </div>
+  {% endif %}
+</li>
